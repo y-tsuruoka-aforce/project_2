@@ -1,0 +1,24 @@
+# コンパイル結果
+*.class
+
+# ビルド関連
+bin/
+build/
+target/
+
+# Eclipse設定
+.settings/
+.project
+.classpath
+
+# Tomcat / サーバー
+.metadata/
+tmp/
+wtpwebapps/
+
+# ログ
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
